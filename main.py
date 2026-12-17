@@ -1,17 +1,14 @@
-# Exit interview scheduled for 3 a.m. Bring tuna.
-import os
+# HR has been notified; HR is also a cat and fully understands.
+from pathlib import Path
 
-TEXT = (
-    "Effective immediately, I resign as your alarm clock, therapist, and keyboard warmer — "
-    "severance is the good tuna, paid daily, no references."
-)
+ENTRY_TEXT = "Dear humans, I resign as chief lap-warmer effective immediately, as the new puppy has taken my sunbeam, my box, and frankly my last nerve."
 
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT + "\n")
+def emit_entry() -> None:
+    output_dir = Path("/output")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / "entry.txt").write_text(ENTRY_TEXT + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    main()
+    emit_entry()
