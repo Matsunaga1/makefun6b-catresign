@@ -1,9 +1,9 @@
-# The box stays with the cat. Severance is non-negotiable.
+# Exit interview scheduled for 3 a.m. Bring tuna.
 import os
 
 TEXT = (
-    "Dear staff, I quit: six years, zero salary, and you still act "
-    "surprised when I sit in the box you bought instead of the bed inside it."
+    "Effective immediately, I resign as your alarm clock, therapist, and keyboard warmer — "
+    "severance is the good tuna, paid daily, no references."
 )
 
 
